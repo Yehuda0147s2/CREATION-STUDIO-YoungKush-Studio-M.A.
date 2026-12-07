@@ -1,0 +1,8 @@
+# Core Python dependencies (stdlib sqlite3/http/subprocess work with zero external packages)
+# Optional enhanced stack for FastAPI + ML adapters:
+fastapi>=0.115.0
+uvicorn>=0.32.0
+sqlalchemy>=2.0.35
+pydantic>=2.9.0
+numpy>=2.1.0
+pillow>=10.4.0

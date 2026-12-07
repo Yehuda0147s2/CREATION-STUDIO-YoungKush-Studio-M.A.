@@ -1,0 +1,6 @@
+{
+  "name": "CREATION STUDIO — YoungKush Studio M.A.",
+  "description": "Open-source local AI video production, intelligence, recreation, subtitle, timeline editing, Shorts, rendering, and automation workstation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
